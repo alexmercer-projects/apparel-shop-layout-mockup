@@ -6,7 +6,7 @@ This is a concept demo. There is no real brand, inventory, or sales history. The
 
 ## View it
 
-Live demo: https://alexmercer-projects.github.io/apparel-shop-layout-mockup/
+Live demo: https://alexmercerprojects.com/apparel-shop-layout-mockup/
 
 Or open `docs/index.html` in a browser. There is no build step. The buy button does not check out.
 
